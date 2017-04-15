@@ -6,8 +6,10 @@ React Test frameworks
 	todo {color:#FF7755; background-color:rgba(255, 255, 186, 0.72);}
 </style>
 <disclaimer>
+
 This page is in [Mark Down (MD)](https://daringfireball.net/projects/markdown/syntax) format. You can choose a chrome plugin like [Markdown Viewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk) to view this page with formating.<br />
 All content in this page is the Intellectual property of [NeuroSystems Technologies Pvt. Ltd.](http://www.neurosys.biz) Copyright 2017. You may refer to this page or keep it as long it bears this copyright.
+
 </disclaimer>
 
 Mocha
